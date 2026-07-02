@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore ASMITRIX's portfolio of completed software projects — websites, web applications, CRMs, and eCommerce platforms built for clients across industries.">
+<title>Our Work | ASMITRIX — Crafting Smart Digital Experiences</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Page Loader -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">
+    <img src="assets/images/asmitrix_logo.png" alt="ASMITRIX" class="logo-img logo-img-loader">
+  </div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- Scroll to Top -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<!-- Mobile Overlay -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- NAVIGATION -->
+<nav class="navbar solid" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/images/logo.png" alt="ASMITRIX" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="work.html" class="active">Our Work</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="index.html#contact" class="btn btn-primary btn-sm"><span>Start a Project</span></a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html#about">About</a>
+  <a href="index.html#services">Services</a>
+  <a href="index.html#process">Process</a>
+  <a href="index.html#projects">Projects</a>
+  <a href="work.html">Our Work</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="index.html#contact" class="btn btn-primary" style="margin-top:16px;justify-content:center;">Start a Project</a>
+</div>
+
+<!-- ================================================
+     PAGE BANNER
+     ================================================ -->
+<section class="page-banner">
+  <div class="hero-grid"></div>
+  <div class="pb-glow-1"></div>
+  <div class="pb-glow-2"></div>
+  <div class="container pb-content">
+    <div class="pb-breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="fa-solid fa-chevron-right" style="font-size:9px;"></i>
+      <span>Our Work</span>
+    </div>
+    <h1 class="pb-title">Our <span class="gradient-text">Work</span></h1>
+    <p class="pb-subtitle">Discover the digital products we have successfully designed and developed for businesses across multiple industries.</p>
+  </div>
+</section>
+
+<!-- ================================================
+     FILTER BAR
+     ================================================ -->
+<section class="filter-section">
+  <div class="container">
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="All">All Projects</button>
+      <button class="filter-btn" data-filter="Healthcare">Healthcare</button>
+      <button class="filter-btn" data-filter="Business">Business</button>
+      <button class="filter-btn" data-filter="Manufacturing">Manufacturing</button>
+      <button class="filter-btn" data-filter="Education">Education</button>
+      <button class="filter-btn" data-filter="Corporate">Corporate</button>
+      <button class="filter-btn" data-filter="Technology">Technology</button>
+      <button class="filter-btn" data-filter="Food">Food</button>
+      <button class="filter-btn" data-filter="Real Estate">Real Estate</button>
+      <button class="filter-btn" data-filter="Landing Pages">Landing Pages</button>
+      <button class="filter-btn" data-filter="Portfolio">Portfolio</button>
+    </div>
+    <div class="filter-count" id="filterCount">Showing <span>10</span> of <span>10</span> projects</div>
+  </div>
+</section>
+
+<!-- ================================================
+     PROJECT GRID
+     ================================================ -->
+<section class="work-grid-section">
+  <div class="container">
+    <div class="work-grid" id="workGrid">
+      <!-- Cards are injected by assets/js/work.js using assets/js/projects-data.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     CTA STRIP
+     ================================================ -->
+<section class="contact-section section-pad-sm" style="padding:80px 0;">
+  <div class="container">
+    <div style="text-align:center;max-width:640px;margin:0 auto;" data-aos="fade-up">
+      <span class="section-label">Got a Project in Mind?</span>
+      <h2 class="section-title">Let's Create Your <span class="gradient-text">Success Story</span></h2>
+      <p class="section-subtitle" style="margin:16px auto 32px;">Join the growing list of businesses that trust ASMITRIX to bring their digital products to life.</p>
+      <a href="index.html#contact" class="btn btn-primary btn-lg">
+        <span>Start Your Project</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     FOOTER
+     ================================================ -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex;">
+            <img src="assets/images/asmitrix_logo.png" alt="ASMITRIX" class="logo-img logo-img-footer">
+          </a>
+          <p class="footer-desc">Crafting Smart Digital Experiences. We help businesses build modern, high-performance digital products that make a real impact.</p>
+          <div class="footer-social">
+            <a class="soc-btn" href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a class="soc-btn" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a class="soc-btn" href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a class="soc-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="soc-btn" href="#" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Quick Links</div>
+          <div class="footer-links">
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#services">Our Services</a>
+            <a href="index.html#process">How We Work</a>
+            <a href="work.html">Portfolio</a>
+            <a href="index.html#testimonials">Reviews</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Services</div>
+          <div class="footer-links">
+            <a href="index.html#services">Website Design</a>
+            <a href="index.html#services">Web Development</a>
+            <a href="index.html#services">Laravel & PHP</a>
+            <a href="index.html#services">React & Next.js</a>
+            <a href="index.html#services">CRM / ERP Systems</a>
+            <a href="index.html#services">eCommerce</a>
+            <a href="index.html#services">API Integration</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Stay Updated</div>
+          <p style="font-size:13px;color:#6B7280;line-height:1.65;margin-bottom:16px;">Subscribe to our newsletter for industry insights and company updates.</p>
+          <div class="newsletter-form">
+            <input class="newsletter-input" type="email" placeholder="your@email.com">
+            <button class="newsletter-btn">Subscribe</button>
+          </div>
+          <div style="margin-top:24px;">
+            <div class="footer-col-title" style="font-size:13px;">Office Hours</div>
+            <p style="font-size:13px;color:#6B7280;line-height:1.7;">Mon – Fri: 9:00 AM – 6:00 PM<br>Sat: 10:00 AM – 2:00 PM<br>Sun: Closed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 <span>ASMITRIX</span>. All rights reserved. Crafted with <span style="color:#EF4444;">♥</span></p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ================================================
+     PROJECT DETAIL MODAL
+     ================================================ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="project-modal">
+    <button class="modal-close" id="modalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div id="modalContent"><!-- Injected by assets/js/work.js --></div>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/projects-data.js"></script>
+<script src="assets/js/work.js"></script>
+</body>
+</html>
